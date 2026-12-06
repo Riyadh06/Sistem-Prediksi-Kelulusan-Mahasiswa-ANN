@@ -163,7 +163,7 @@ Buka browser pada alamat: **`http://localhost:8501`**.
 ---
 
 ## 👨‍💻 Kontributor
-- **Nama Mahasiswa:** [Nama Anda]
-- **NIM:** [NIM Anda]
+- **Nama Mahasiswa:** Muhammad Isra' Aulia
+- **NIM:** 2408107010006
 - **Program Studi:** Teknik Informatika / Ilmu Komputer (S1)
 - **Mata Kuliah:** Artificial Intelligence (Semester 5)
